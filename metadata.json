@@ -1,0 +1,5 @@
+{
+  "name": "GH Uploader",
+  "description": "Upload, compress, and manage files in a GitHub repository directly from the browser.",
+  "requestFramePermissions": []
+}
